@@ -1,5 +1,6 @@
 const myLibrary=[];
-function Book(title,author,pages,read){
+ class Book{
+    constructor(title,author,pages,read){ 
     this.title=title;
     this.author=author;
     this.pages=pages;
@@ -8,6 +9,7 @@ function Book(title,author,pages,read){
         return(this.author+this.title+this.pages+this.read);
     }
     this.id=crypto.randomUUID();
+}
 }
 function addBookToLibrary(title,author,pages,read){
     const book=new Book(title,author,pages,read);
